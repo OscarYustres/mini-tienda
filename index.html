@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="styles.css">
+    <title>Mini Tienda De Vinilos</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Vinilos & Música</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Discos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Ofertas</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            🛒 Carrito
+                            <span id="badge" class="badge-number">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row">
+            <!-- Productos (8 columnas) -->
+            <div class="col-12 col-lg-8">
+                <h2 class="mb-4">🔥 Discos de Vinilo - Rap 90s</h2>
+                <div id="productos-container" class="row g-4">
+                    <div class="text-center text-white">Cargando productos...</div>
+                </div>
+            </div>
+            
+            <!-- Carrito (4 columnas) -->
+            <div class="col-12 col-lg-4 mt-4 mt-lg-0">
+                <div class="carrito-sidebar">
+                    <h3><i class="bi bi-cart-fill"></i> Mi Carrito</h3>
+                    
+                    <!-- ✅ Lista del carrito - VACÍA (el JS agregará el mensaje) -->
+                    <ul id="lista-carrito">
+                        <!-- El mensaje se genera dinámicamente -->
+                    </ul>
+                    
+                    <!-- Total -->
+                    <div class="total-row">
+                        <strong>Total:</strong> <span id="total">$0</span>
+                    </div>
+                    
+                    <!-- Botón vaciar carrito -->
+                    <button id="btn-vaciar" class="btn">
+                        🗑️ Vaciar Carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
